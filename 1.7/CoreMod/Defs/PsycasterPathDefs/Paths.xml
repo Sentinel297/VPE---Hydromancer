@@ -3,11 +3,11 @@
     <VanillaPsycastsExpanded.PsycasterPathDef>
     <defName>VPE_HydromancerSTNL</defName>
     <label>Hydromancer</label>
-    <description>Turn the tides in your favor.</description>
+    <description>Hydromancers manipulate the flow of many things, capable of purifiying infections and diseases in creatures.</description>
     <background>UI_HydromancerSTNL/Tree/Hydromancertreebase</background>
     <altBackground>UI_HydromancerSTNL/Tree/Hydromancertreebase</altBackground>
     <tab>Misc</tab>
-    <tooltip>Turn the tides in your favor.</tooltip>
+    <tooltip>Hydromancers manipulate the flow of many things, capable of purifiying infections and diseases in creatures.</tooltip>
   </VanillaPsycastsExpanded.PsycasterPathDef>
 
 </Defs>
